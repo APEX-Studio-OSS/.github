@@ -20,4 +20,6 @@ We publish the source code for selected projects so anyone can see how they work
 
 ## Founder
 
-[Subhodeep Rajak](https://github.com/Subhodeep-Rajak) leads product design, development, testing, and releases. The name APEX comes from the idea of a mountain peak and reflects the standard he set for the studio: pay attention to the details people rely on, even when they don’t notice them.
+[Subhodeep Rajak](https://github.com/Subhodeep-Rajak) leads product design, development, testing, and releases.
+
+The name APEX comes from the idea of a mountain peak and reflects the standard he set for the studio: pay attention to the details people rely on, even when they don’t notice them.
