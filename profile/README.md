@@ -8,7 +8,7 @@ Flow is a local-first Android expense tracker for recording expenses, planning b
 
 [Install from Google Play](https://play.google.com/store/apps/details?id=com.flow.apex) · [Browse source code](https://github.com/APEX-Studio-OSS/Flow) · [Website and support](https://apex-studio-oss.github.io/Flow-Website/)
 
-## Design and documentation
+## Design and Documentation
 
 In Flow, an Android Quick Settings tile opens the expense form directly. For a task people repeat often, that saves them from navigating through the app each time.
 
