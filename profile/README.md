@@ -14,6 +14,10 @@ In Flow, an Android Quick Settings tile opens the expense form directly. For a t
 
 Flow’s source code, installation instructions, and privacy policy are public. Users can see how the app handles their data and where to get support.
 
+## Open Source and Maintenance
+
+We publish the source code for selected projects so anyone can see how they work and reuse the code under each project’s license. APEX Studio maintainers manage the official repositories, and we don’t accept external code contributions.
+
 ## Founder
 
 [Subhodeep Rajak](https://github.com/Subhodeep-Rajak) leads product design, development, testing, and releases. The name APEX comes from the idea of a mountain peak and reflects the standard he set for the studio: pay attention to the details people rely on, even when they don’t notice them.
