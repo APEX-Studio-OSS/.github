@@ -1,27 +1,19 @@
 # APEX Studio
 
-**APEX Studio** is an independent open-source software brand founded by **Subhodeep Rajak**.
+APEX Studio is an independent open-source software studio founded by [Subhodeep Rajak](https://github.com/Subhodeep-Rajak) in January 2026. The studio builds Android apps for everyday use, with a focus on clear interfaces and keeping personal data on the device where possible.
 
-It is the official home for independently developed applications, tools, and digital projects focused on practical design, privacy-conscious software, and clean user experience.
+## Flow
 
-## Current Project
+Flow is a local-first Android expense tracker for recording expenses, planning budgets, and reviewing spending. It works without an account and stores financial records on the device. Users can export a backup when they need one.
 
-### Flow
+[Install from Google Play](https://play.google.com/store/apps/details?id=com.flow.apex) · [Browse source code](https://github.com/APEX-Studio-OSS/Flow) · [Website and support](https://apex-studio-oss.github.io/Flow-Website/)
 
-**Flow** is a local-first Android expense tracker for recording expenses, planning budgets, organizing categories, reviewing spending insights, and managing local backup files.
+## Design and documentation
 
-- App repository: [Flow](https://github.com/Apex-Studio-OSS/Flow)
-- Website: [Flow Website](https://apex-studio-oss.github.io/Flow-Website/)
-- Support, Privacy Policy, and Terms: available through the official Flow website
+In Flow, an Android Quick Settings tile opens the expense form directly. For a task people repeat often, that saves them from navigating through the app each time.
 
-## Project Principles
-
-- Local-first data handling
-- Practical everyday software
-- Clean and maintainable user experience
-- Open-source development
-- Clear documentation and release process
+Flow’s source code, installation instructions, and privacy policy are public. Users can see how the app handles their data and where to get support.
 
 ## Founder
 
-Created and maintained by **Subhodeep Rajak** under the APEX Studio software brand.
+[Subhodeep Rajak](https://github.com/Subhodeep-Rajak) leads product design, development, testing, and releases. The name APEX comes from the idea of a mountain peak and reflects the standard he set for the studio: pay attention to the details people rely on, even when they don’t notice them.
